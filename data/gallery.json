@@ -438,17 +438,22 @@
  {
   "key": "news",
   "title": "In the News",
-  "desc": "Newspaper coverage of the ARC rover team.",
+  "desc": "Newspaper coverage of ARC projects.",
   "items": [
    {
     "src": "assets/images/gallery/news/news-01.jpg",
     "thumb": "assets/images/gallery/news/news-01-t.jpg",
-    "caption": "Newspaper coverage"
+    "caption": "Hindustan (Nov 2026): Nandighosh rocket and Jatayu drone at the state exhibition, Khelgaon, Ranchi"
    },
    {
     "src": "assets/images/gallery/news/news-02.jpg",
     "thumb": "assets/images/gallery/news/news-02-t.jpg",
-    "caption": "Newspaper coverage"
+    "caption": "Newspaper coverage of the rover team"
+   },
+   {
+    "src": "assets/images/gallery/news/news-03.jpg",
+    "thumb": "assets/images/gallery/news/news-03-t.jpg",
+    "caption": "Newspaper coverage of the rover team"
    }
   ]
  }
