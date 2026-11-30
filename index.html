@@ -19,7 +19,7 @@
   <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
 
   <!-- Master Stylesheet with cache bust -->
-  <link rel="stylesheet" href="css/style.css?v=51">
+  <link rel="stylesheet" href="css/style.css?v=55">
 </head>
 <body>
   <!-- ======================================================================
@@ -42,6 +42,7 @@
           <a href="projects.html" class="nav-link">Projects</a>
           <a href="team.html" class="nav-link">Team</a>
           <a href="sponsors.html" class="nav-link">Sponsors</a>
+          <a href="gallery.html" class="nav-link ">Gallery</a>
           <a href="alumni.html" class="nav-link ">Alumni</a>
           <a href="join.html" class="btn btn-primary btn-sm">Join ARC</a>
         </div>
@@ -78,6 +79,26 @@
       </div>
     </div>
   </header>
+  <!-- Inside ARC: photo strip (links to gallery) -->
+  <section class="section inside-arc" id="inside-arc">
+    <div class="container">
+      <div class="inside-head">
+        <div><span class="section-pill">Inside ARC</span><h2 class="section-title">Built, Tested, Flown</h2></div>
+        <a href="gallery.html" class="btn btn-secondary">Open Gallery <i data-lucide="arrow-right" style="width:16px;height:16px;"></i></a>
+      </div>
+      <div class="inside-grid">
+        <a href="gallery.html#rover-trials" class="inside-tile big"><img src="assets/images/gallery/rover-trials/rover-trials-02.jpg" alt="Rover night field trial" loading="lazy"><span>Rover field trials</span></a>
+        <a href="gallery.html#rover-build" class="inside-tile"><img src="assets/images/gallery/rover-build/rover-build-17-t.jpg" alt="3D printer at work" loading="lazy"><span>Fabrication</span></a>
+        <a href="gallery.html#rover-design" class="inside-tile"><img src="assets/images/gallery/rover-design/rover-design-05-t.jpg" alt="Rover with arm CAD" loading="lazy"><span>Design &amp; CAD</span></a>
+        <a href="gallery.html#rover-arm" class="inside-tile"><img src="assets/images/gallery/rover-arm/rover-arm-01-t.jpg" alt="Robotic arm bench test" loading="lazy"><span>Arm testing</span></a>
+        <a href="gallery.html#nidar" class="inside-tile"><img src="assets/images/gallery/nidar/nidar-01-t.jpg" alt="Real LiDAR map" loading="lazy"><span>NIDAR LiDAR map</span></a>
+        <a href="gallery.html#rover-team" class="inside-tile wide"><img src="assets/images/gallery/rover-team/rover-team-01.jpg" alt="Team with the rover" loading="lazy"><span>The team</span></a>
+        <a href="gallery.html#drone-cad" class="inside-tile"><img src="assets/images/gallery/drone-cad/drone-cad-01-t.jpg" alt="Quadcopter CAD" loading="lazy"><span>Drone design</span></a>
+        <a href="gallery.html#eyantra" class="inside-tile"><img src="assets/images/gallery/eyantra/eyantra-02-t.jpg" alt="eYantra ArUco detection" loading="lazy"><span>eYantra simulation</span></a>
+      </div>
+    </div>
+  </section>
+
 
 <section class="section section-alt" id="philosophy">
     <div class="container">
@@ -248,7 +269,7 @@
       </div>
 
       <!-- 2. Upcoming Pipeline (2026-2027) -->
-      <div style="margin-bottom: 36px;">
+      <div class="home-upcoming" style="margin-bottom: 36px;">
         <div style="display:flex; align-items:center; gap:10px; margin-bottom:16px;">
           <span class="section-pill" style="margin-bottom:0; font-size:0.75rem;">Upcoming Participation Pipeline (2026&ndash;2027)</span>
         </div>
@@ -576,6 +597,7 @@
             <li><a href="projects.html">Hardware &amp; Projects</a></li>
             <li><a href="team.html">Post Bearers &amp; Mentors</a></li>
             <li><a href="sponsors.html">Sponsors &amp; Partners</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
             <li><a href="alumni.html">Alumni Network</a></li>
             <li><a href="join.html">Recruitment &amp; Contact</a></li>
           </ul>
