@@ -3747,3 +3747,6 @@ html[data-theme] .page-hero .section-pill{display:block;margin:14px 0 8px}
 html[data-theme] .quick-stat-item strong,html[data-theme] .quick-stat-item .s-number,html[data-theme] .quick-stat-item div:first-child{font-family:var(--font-heading) !important}
 html[data-theme] .page-hero .section-pill{display:block;margin:14px 0 8px}
 .alumni-grid{align-items:start}
+/* v51 hero photo: IRoC-U 2024 rover at night (dark sky on the left keeps text readable) */
+html[data-theme] .hero.hero-photo{background:linear-gradient(90deg,rgba(6,16,32,.88) 0%,rgba(6,16,32,.6) 38%,rgba(6,16,32,.05) 70%),url('../assets/images/hero_rover_night.jpg') right center/cover no-repeat !important}
+@media (max-width:760px){html[data-theme] .hero.hero-photo{background:linear-gradient(180deg,rgba(6,16,32,.55) 0%,rgba(6,16,32,.85) 100%),url('../assets/images/hero_rover_night.jpg') 72% center/cover no-repeat !important}}
