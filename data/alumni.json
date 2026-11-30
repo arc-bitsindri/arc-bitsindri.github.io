@@ -1,0 +1,32 @@
+{
+ "updated": "2026-11-30",
+ "alumni": [
+  {
+   "name": "Kumar Satyam Saurabh",
+   "batch": "2025",
+   "branch": "Mechanical Engineering",
+   "role": "M. Tech in Aerospace Engineering (Aerodynamics)",
+   "org": "IIT Bombay",
+   "city": "Mumbai, India",
+   "arc_role": "President (2024-2025)",
+   "email": "kumarsatyamsaurabh@gmail.com",
+   "linkedin": "https://www.linkedin.com/in/kumar-satyam-saurabh/",
+   "photo": "assets/images/alumni/kumar-satyam-saurabh.jpg",
+   "projects": "ISRO Robotics Challenge (IRoC-U), IN-SPACe Model Rocketry Challenge, SAE Aerothon",
+   "memory": "Forming the club and helping as advisor in IRoC rover and as a team member in inspace model rocketry challenge were some of my best days from college",
+   "advice": "Learn from making (or breaking) stuff and keep tinkering and working on as many projects as possible."
+  },
+  {
+   "name": "Sourabh Poddar",
+   "batch": "2026",
+   "branch": "Electrical Engineering",
+   "role": "GET",
+   "org": "RIL",
+   "city": "Jamnagar, India",
+   "arc_role": "Social Media Head",
+   "email": "poddarsourabh9939@gmail.com",
+   "linkedin": "https://www.linkedin.com/in/sourabh-poddar-3bbb75262",
+   "photo": "assets/images/alumni/sourabh-poddar.jpg"
+  }
+ ]
+}
