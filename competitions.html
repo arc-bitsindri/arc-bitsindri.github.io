@@ -21,7 +21,7 @@
   <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
 
   <!-- Master Stylesheet with cache bust -->
-  <link rel="stylesheet" href="css/style.css?v=59">
+  <link rel="stylesheet" href="css/style.css?v=60">
 
 </head>
 <body>
@@ -84,7 +84,8 @@
       <div class="philosophy-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px;">
         
         <!-- NIDAR 2.0 AirMouse -->
-        <div class="philosophy-card" style="border-top: 3px solid #10b981; padding:28px;">
+        <div class="philosophy-card mission-wide" style="border-top: 3px solid #10b981; padding:28px;">
+          <div class="mw-text">
           <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:14px;">
             <div class="mission-logo-badge">
               <img src="assets/images/logos/nidar.png" alt="NIDAR 2.0 Logo">
@@ -101,6 +102,8 @@
           <div style="background:var(--bg-surface); padding:16px; border-radius:var(--radius-md); border:1px solid var(--border); font-size:0.84rem; line-height:1.5; color:var(--text-secondary); margin-bottom:16px;">
             <strong style="color:var(--text-main);">Current Status:</strong> Hardware assembly &amp; physical flight stabilization completed at BIT Sindri. Cartographer 2D LiDAR SLAM mapping successfully tested &amp; verified. Currently advancing to the autonomous survivor detection &amp; target localization phase.
           </div>
+          </div>
+          <div class="mw-media">
           <div class="video-wrapper" style="border-radius:var(--radius-md); overflow:hidden; border:1px solid var(--border);">
             <video controls playsinline preload="metadata" poster="assets/videos/poster_nidar_slam.jpg" style="width:100%; display:block;">
               <source src="assets/videos/nidar_slam_mapping.mp4" type="video/mp4">
@@ -111,37 +114,9 @@
             <span>&bull; Real Cartographer SLAM Telemetry</span>
             <span>RViz 2D Grid Mapping</span>
           </div>
+          </div>
         </div>
 
-        <!-- eYantra 2026-27 -->
-        <div class="philosophy-card" style="border-top: 3px solid #10b981; padding:28px;">
-          <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:14px;">
-            <div class="mission-logo-badge">
-              <img src="assets/images/logos/eyantra.png" alt="eYantra Logo">
-            </div>
-            <span class="live-pill" style="font-size:0.75rem; padding:4px 10px;"><span class="live-dot"></span> STAGE 1 COMPLETED</span>
-          </div>
-          <h3 style="font-size:1.25rem; margin-bottom:8px;">eYantra Robotics Competition 2026&ndash;27</h3>
-          <div style="font-family:var(--font-mono); font-size:0.82rem; color:var(--primary); font-weight:700; margin-bottom:14px;">
-            ORGANIZER: IIT BOMBAY &bull; MINISTRY OF EDUCATION
-          </div>
-          <p style="font-size:0.92rem; color:var(--text-secondary); line-height:1.6; margin-bottom:16px;">
-            Nationwide robotics and embedded engineering competition hosted by IIT Bombay. Challenging university teams to design autonomous multi-agent aerial and terrestrial robotic systems to solve simulated industrial and disaster scenarios.
-          </p>
-          <div style="background:var(--bg-surface); padding:16px; border-radius:var(--radius-md); border:1px solid var(--border); font-size:0.84rem; line-height:1.5; color:var(--text-secondary); margin-bottom:16px;">
-            <strong style="color:var(--text-main);">Current Status:</strong> Team ARC successfully qualified Stage 1 with top regional scores. Currently building algorithmic simulation pipelines and hardware integration for Stage 2 tasks.
-          </div>
-          <div class="video-wrapper" style="border-radius:var(--radius-md); overflow:hidden; border:1px solid var(--border);">
-            <video controls playsinline preload="metadata" poster="assets/videos/poster_eyantra_sim.jpg" style="width:100%; display:block;">
-              <source src="assets/videos/eyantra_drone_sim.mp4" type="video/mp4">
-              Your browser does not support the video tag.
-            </video>
-          </div>
-          <div style="font-family:var(--font-mono); font-size:0.75rem; color:var(--text-secondary); margin-top:8px; display:flex; justify-content:space-between;">
-            <span>&bull; Autonomous Drone Simulation</span>
-            <span>ROS 2 &amp; Gazebo Environment</span>
-          </div>
-        </div>
 
       </div>
     </div>
@@ -489,6 +464,51 @@
         </div>
         </div>
 
+
+        <!-- eYantra 2026-27 (participated, did not advance past Stage 1) -->
+        <div class="past-comp-card pc-row">
+          <div class="pc-side">
+          <div class="card-header-row">
+            <div class="mission-logo-badge">
+              <img src="assets/images/logos/eyantra.png" alt="eYantra Logo">
+            </div>
+            <span class="comp-status-badge">PARTICIPATED</span>
+          </div>
+          <h3>eYantra Robotics Competition 2026&ndash;27 &mdash; Khoj-o-Drone</h3>
+          <div class="pc-media2" style="grid-template-columns:1fr;">
+            <div class="pc-m" style="height:220px;"><video controls playsinline preload="metadata" poster="assets/videos/poster_eyantra_sim.jpg" title="eYantra autonomous drone simulation">
+              <source src="assets/videos/eyantra_drone_sim.mp4" type="video/mp4">
+            </video></div>
+          </div>
+          </div>
+          <div class="pc-body">
+          <div class="past-comp-meta">
+            <strong>Conducted by:</strong><br>
+            IIT Bombay (e-Yantra), Ministry of Education.
+          </div>
+
+          <div class="past-comp-meta">
+            <strong>Theme:</strong><br>
+            Khoj-o-Drone: an autonomous drone that searches a disaster zone for survivors and estimates their coordinates.
+          </div>
+
+          <div class="past-comp-meta">
+            <strong>What We Built:</strong><br>
+            An autonomous drone simulation pipeline in ROS 2 and Gazebo for the Stage 1 tasks.
+          </div>
+
+          <div class="past-comp-meta">
+            <strong>Result:</strong><br>
+            Took part in Stage 1; the team did not advance to the next stage.
+          </div>
+
+          <div class="past-comp-result">
+            <i data-lucide="flag" style="width:16px;height:16px;"></i>
+            <span>Participated &bull; eYantra 2026&ndash;27 (Stage 1)</span>
+          </div>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
@@ -535,9 +555,9 @@
 
         <div class="step-card step-active">
           <div class="step-year">2026-27</div>
-          <div class="step-badge active-badge"><span class="pulse-dot"></span> Active Build &bull; eYantra &amp; NIDAR 2.0</div>
+          <div class="step-badge active-badge"><span class="pulse-dot"></span> Active Build &bull; NIDAR 2.0</div>
           <h4>Indoor Search Drones</h4>
-          <p>Competing in eYantra Khoj-o-Drone (Stage 1 completed, result awaited) and building a GPS-denied drone for NIDAR 2.0 AirMouse, now under testing.</p>
+          <p>Building a GPS-denied indoor search drone for NIDAR 2.0 AirMouse, now under testing. Also took part in eYantra Khoj-o-Drone (Stage 1).</p>
         </div>
 
         <div class="step-card step-future">

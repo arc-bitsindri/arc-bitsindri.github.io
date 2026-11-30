@@ -4015,3 +4015,9 @@ html[data-theme] .alumni-now,html[data-theme] .alumni-arc{font-size:.95rem !impo
 html[data-theme] .alumni-quote{font-size:.92rem !important}
 html[data-theme] .alumni-links{margin-top:auto !important;padding-top:10px}
 @media (max-width:760px){html[data-theme] .alumni-grid{grid-template-columns:1fr !important}}
+/* single active mission: text left, media right */
+html[data-theme] .philosophy-card.mission-wide{display:grid !important;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+html[data-theme] .mission-wide .mw-media{min-width:0}
+html[data-theme] .mission-wide .mw-media img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:8px;display:block;background:#fff}
+html[data-theme] .mission-wide .mw-media .video-wrapper{margin:0}
+@media (max-width:900px){html[data-theme] .philosophy-card.mission-wide{grid-template-columns:1fr;gap:20px}}
