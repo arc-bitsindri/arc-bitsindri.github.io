@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-02",
  "alumni": [
   {
    "name": "Indra Bhushan Dubey",
@@ -30,6 +30,36 @@
    "projects": "ISRO Robotics Challenge (IRoC-U), IN-SPACe Model Rocketry Challenge, SAE Aerothon",
    "memory": "Forming the club and helping as advisor in IRoC rover and as a team member in inspace model rocketry challenge were some of my best days from college",
    "advice": "Learn from making (or breaking) stuff and keep tinkering and working on as many projects as possible."
+  },
+  {
+   "name": "Arman Singh",
+   "batch": "2026",
+   "branch": "Computer Science & Engineering",
+   "role": "Graduate Engineer Trainee",
+   "org": "Globallogic Hitachi",
+   "city": "Noida, India",
+   "arc_role": "Secretary",
+   "email": "armansingh1196@gmail.com",
+   "linkedin": "https://www.linkedin.com/in/armansingh007",
+   "photo": "assets/images/alumni/arman-singh.jpg",
+   "projects": "ISRO Robotics Challenge (IRoC-U), IN-SPACe Model Rocketry Challenge",
+   "memory": "",
+   "advice": "Be consistent, work on implementations more than theory"
+  },
+  {
+   "name": "Pranav Kumar Singh",
+   "batch": "2026",
+   "branch": "Electrical Engineering",
+   "role": "Software Developer",
+   "org": "Maya Data Privacy",
+   "city": "Ranchi, India",
+   "arc_role": "Head of Software and Autonomous Systems",
+   "email": "acadpranav021@gmail.com",
+   "linkedin": "https://www.linkedin.com/in/pranav-kumar-singh/",
+   "photo": "assets/images/alumni/pranav-kumar-singh.jpg",
+   "projects": "SAE Aerothon",
+   "memory": "When I was Working in avionics for SAE Aerothon. It was new and got to learn various aspects of Drone making.",
+   "advice": "Strive to keep learning and moving forward. Depression can't hit a moving target. ; )"
   },
   {
    "name": "Avinash Kumar Yadav",
