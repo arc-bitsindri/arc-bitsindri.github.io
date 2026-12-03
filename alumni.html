@@ -25,7 +25,7 @@
   <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
 
   <!-- Master Stylesheet with cache bust -->
-  <link rel="stylesheet" href="css/style.css?v=62">
+  <link rel="stylesheet" href="css/style.css?v=63">
 
 </head>
 
@@ -95,7 +95,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
-          <h4>Aero &amp; & Robotics Community</h4>
+          <h4>Aero &amp; Robotics Community</h4>
           <p>
             Birsa Institute of Technology (BIT) Sindri,<br>
             Dhanbad, Jharkhand &ndash; 828123, India.
@@ -177,9 +177,9 @@
           var now = [a.role, a.org].filter(Boolean).join(', ');
           var html = '<article class="alumni-card"><div class="alumni-top">' + pic + '<div><h3 class="alumni-name">' + esc(a.name) + '</h3><p class="alumni-batch">Batch of ' + esc(a.batch) + ' &middot; ' + esc(a.branch) + '</p></div></div>';
           if (now) html += '<p class="alumni-now">' + esc(now) + (a.city ? '<span>' + esc(a.city) + '</span>' : '') + '</p>';
-          if (a.arc_role) html += '<p class="alumni-arc"><b>At ARC:</b> ' + esc(a.arc_role) + (a.projects ? ' &middot; ' + esc(a.projects) : '') + '</p>';
+          if (a.arc_role) html += '<p class="alumni-arc"><b>At ARC:</b> ' + esc(a.arc_role) + '</p>';
           if (a.memory) html += '<p class="alumni-quote">&ldquo;' + esc(a.memory) + '&rdquo;<small>Memory from ARC</small></p>';
-          if (a.advice) html += '<p class="alumni-quote">&ldquo;' + esc(a.advice) + '&rdquo;<small>Advice for members</small></p>';
+          else if (a.advice) html += '<p class="alumni-quote">&ldquo;' + esc(a.advice) + '&rdquo;<small>Advice for members</small></p>';
           var links = '';
           if (a.linkedin) links += '<a href="' + esc(a.linkedin) + '" target="_blank" rel="noopener"><i data-lucide="linkedin" style="width:15px;height:15px"></i>LinkedIn</a>';
           if (a.email) links += '<a href="mailto:' + esc(a.email) + '"><i data-lucide="mail" style="width:15px;height:15px"></i>Email</a>';

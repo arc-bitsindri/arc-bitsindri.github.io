@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "alumni": [
   {
    "name": "Indra Bhushan Dubey",
@@ -45,6 +45,21 @@
    "projects": "ISRO Robotics Challenge (IRoC-U), IN-SPACe Model Rocketry Challenge",
    "memory": "",
    "advice": "Be consistent, work on implementations more than theory"
+  },
+  {
+   "name": "Nishi Kant Mandal",
+   "batch": "2026",
+   "branch": "Civil Engineering",
+   "role": "SDE 1",
+   "org": "Maya Data Privacy Limited",
+   "city": "Dehradun, India",
+   "arc_role": "President",
+   "email": "nishikantmandal007@gmail.com",
+   "linkedin": "https://www.linkedin.com/in/nishikantmandal007/",
+   "photo": "assets/images/alumni/nishi-kant-mandal.jpg",
+   "projects": "ISRO Robotics Challenge (IRoC-U), IN-SPACe Model Rocketry Challenge",
+   "memory": "Struggles of my second year, making the rover, day and night in the project lab, eating once in a day with friends. Enjoying AC in the project lab during peak summer and a lot more.",
+   "advice": "Keep exploring and keep up the curiosity"
   },
   {
    "name": "Pranav Kumar Singh",

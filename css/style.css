@@ -4101,3 +4101,9 @@ html[data-theme] .tier-cat{display:block;font-size:.7rem;font-weight:700;letter-
 html[data-theme] .sponsor-logo-box img{opacity:1 !important;filter:none !important;transform:none !important}
 html[data-theme] .sponsor-slot:hover .sponsor-logo-box{transform:none !important;box-shadow:none !important}
 html[data-theme] .sponsor-logo-box img[src*="bitsaa"]{width:100% !important}
+
+/* v63 alumni: bigger photos, shorter cards */
+html[data-theme] .alumni-photo,html[data-theme] .alumni-initials{width:120px !important;height:120px !important}
+html[data-theme] .alumni-initials{font-size:2rem}
+html[data-theme] .alumni-top{gap:22px}
+@media (max-width:480px){html[data-theme] .alumni-photo,html[data-theme] .alumni-initials{width:96px !important;height:96px !important}}
