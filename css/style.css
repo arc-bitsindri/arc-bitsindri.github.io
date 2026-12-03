@@ -1,5 +1,5 @@
 /* ==========================================================================
-   AERO & ROBOTICS CLUB (ARC) - BIT SINDRI
+   AERO & ROBOTICS COMMUNITY (ARC) - BIT SINDRI
    Clean, Minimal, Professional Light Theme Stylesheet
    (Inspired by aerorobotics.club)
    ========================================================================== */
@@ -3939,71 +3939,71 @@ html[data-theme] .past-comp-grid>.past-comp-card.pc-row{align-items:stretch}
 html[data-theme] .pc-body{align-self:center}
 /* =====================================================================
    v58 DARK THEME (toggle in navbar, choice saved per visitor)
-   Palette (user, 2026-11-30): #DB5B3E accent, #54E0FD cyan, #642F23/#5E3A2B browns, #57A164 green, #D1AF9E beige. Light theme untouched.
+   Palette (user, 2026-11-30): #DB5B3E accent, #54E0FD cyan, night-sky navy #0B1026/#151E3D/#1E2A55, #57A164 green, #B8C5E6 soft blue text (was brown, changed 2026-12-02). Light theme untouched.
    ===================================================================== */
 .theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;margin-left:10px;border-radius:8px;border:1px solid var(--c-line);background:transparent;color:var(--c-navy);cursor:pointer;flex-shrink:0;transition:border-color .2s,background .2s}
 .theme-toggle:hover{border-color:var(--c-navy)}
 .nav-right-actions{display:flex;align-items:center}
 html[data-theme="dark"]{color-scheme:dark;
-  --c-navy:#FBF2EC; --c-navy-2:#F1DCCF; --c-accent:#DB5B3E; --c-accent-dk:#E98366;
-  --c-text:#F4E9E2; --c-text-2:#D1AF9E; --c-muted:#A88C7E; --c-line:#47302A; --c-alt:#21160F;
-  --bg-body:#1A110D; --bg-card:#2A1B14; --bg-surface:#21160F; --bg-subtle:#21160F; --bg:#1A110D; --border:#47302A; --border-light:#3A2620;
-  --text-main:#F4E9E2; --text-secondary:#D1AF9E; --text-muted:#A88C7E; --text-white:#fff;
-  --primary:#F1DCCF; --primary-hover:#fff; --primary-light:#1A2A45; --primary-border:#5E3A2B; --accent:#DB5B3E;
-  --shadow-sm:none; --shadow-md:0 12px 30px -14px rgba(0,0,0,.6); --nav-bg:rgba(26,17,13,.96)}
-html[data-theme="dark"] body{background:#1A110D !important;color:var(--c-text)}
-html[data-theme="dark"] .navbar,html[data-theme="dark"] .navbar.scrolled{background:rgba(26,17,13,.96) !important;border-bottom-color:#3A2620}
+  --c-navy:#F5F7FF; --c-navy-2:#DCE4FF; --c-accent:#DB5B3E; --c-accent-dk:#E98366;
+  --c-text:#EEF1FA; --c-text-2:#B8C5E6; --c-muted:#8C9AC2; --c-line:#2A3763; --c-alt:#0F1630;
+  --bg-body:#0B1026; --bg-card:#151E3D; --bg-surface:#0F1630; --bg-subtle:#0F1630; --bg:#0B1026; --border:#2A3763; --border-light:#232F57;
+  --text-main:#EEF1FA; --text-secondary:#B8C5E6; --text-muted:#8C9AC2; --text-white:#fff;
+  --primary:#DCE4FF; --primary-hover:#fff; --primary-light:#1A2A45; --primary-border:#34437A; --accent:#DB5B3E;
+  --shadow-sm:none; --shadow-md:0 12px 30px -14px rgba(0,0,0,.6); --nav-bg:rgba(11,16,38,.96)}
+html[data-theme="dark"] body{background:#0B1026 !important;color:var(--c-text)}
+html[data-theme="dark"] .navbar,html[data-theme="dark"] .navbar.scrolled{background:rgba(11,16,38,.96) !important;border-bottom-color:#232F57}
 html[data-theme="dark"] .nav-links{background:transparent}
-@media (max-width:1040px){html[data-theme="dark"] .nav-links{background:#1A110D !important;border-color:#3A2620 !important}}
-html[data-theme="dark"] .nav-toggle span{background:#F4E9E2 !important}
+@media (max-width:1040px){html[data-theme="dark"] .nav-links{background:#0B1026 !important;border-color:#232F57 !important}}
+html[data-theme="dark"] .nav-toggle span{background:#EEF1FA !important}
 html[data-theme="dark"] .brand-logo{background:#fff;border-radius:50%;padding:2px}
-html[data-theme="dark"] .section{background:#1A110D !important}
-html[data-theme="dark"] .section-alt{background:#21160F !important}
-html[data-theme="dark"] .page-hero{background:#24170F !important;border-bottom:1px solid #3A2620}
-html[data-theme="dark"] .cta-band{background:#24170F !important;border-top:1px solid #3A2620}
-html[data-theme="dark"] .footer{background:#120B08 !important}
-html[data-theme="dark"] :is(.philosophy-card,.member-card,.past-comp-card,.proj-card,.upcoming-card,.subsystem-card,.video-card,.sponsor-slot,.step-card,.about-meta-box,.about-photo-card,.mission-card,.contact-item,.alumni-card,.gal-video,.comp-photo-item){background:#2A1B14 !important;border-color:#47302A !important}
-html[data-theme="dark"] #about .about-meta-box{background:#2A1B14 !important}
-html[data-theme="dark"] .step-card.step-future{background:#2A1B14 !important;border-color:#7A5040 !important}
+html[data-theme="dark"] .section{background:#0B1026 !important}
+html[data-theme="dark"] .section-alt{background:#0F1630 !important}
+html[data-theme="dark"] .page-hero{background:#111A3A !important;border-bottom:1px solid #232F57}
+html[data-theme="dark"] .cta-band{background:#111A3A !important;border-top:1px solid #232F57}
+html[data-theme="dark"] .footer{background:#070B1C !important}
+html[data-theme="dark"] :is(.philosophy-card,.member-card,.past-comp-card,.proj-card,.upcoming-card,.subsystem-card,.video-card,.sponsor-slot,.step-card,.about-meta-box,.about-photo-card,.mission-card,.contact-item,.alumni-card,.gal-video,.comp-photo-item){background:#151E3D !important;border-color:#2A3763 !important}
+html[data-theme="dark"] #about .about-meta-box{background:#151E3D !important}
+html[data-theme="dark"] .step-card.step-future{background:#151E3D !important;border-color:#4A5C99 !important}
 html[data-theme="dark"] .step-card.step-active{border-color:var(--c-accent) !important}
-html[data-theme="dark"] :is(.comp-status-badge,.proj-tag,.live-pill,.s-tag,.video-tag,.step-badge,.member-role){background:#642F23 !important;color:#F1DCCF !important;border-color:#5E3A2B !important}
-html[data-theme="dark"] :is(.philosophy-icon,.s-icon,.proj-icon){background:#642F23 !important;color:#F1DCCF !important}
-html[data-theme="dark"] .btn-secondary,html[data-theme="dark"] .btn-view-all{background:transparent !important;border-color:#7A5040 !important;color:#F4E9E2 !important}
-html[data-theme="dark"] .btn-secondary:hover,html[data-theme="dark"] .btn-view-all:hover{border-color:#F1DCCF !important}
+html[data-theme="dark"] :is(.comp-status-badge,.proj-tag,.live-pill,.s-tag,.video-tag,.step-badge,.member-role){background:#1E2A55 !important;color:#DCE4FF !important;border-color:#34437A !important}
+html[data-theme="dark"] :is(.philosophy-icon,.s-icon,.proj-icon){background:#1E2A55 !important;color:#DCE4FF !important}
+html[data-theme="dark"] .btn-secondary,html[data-theme="dark"] .btn-view-all{background:transparent !important;border-color:#4A5C99 !important;color:#EEF1FA !important}
+html[data-theme="dark"] .btn-secondary:hover,html[data-theme="dark"] .btn-view-all:hover{border-color:#DCE4FF !important}
 html[data-theme="dark"] :is(h1,h2,h3,h4,h5,strong,b){color:inherit}
-html[data-theme="dark"] :is(.section-title,.member-name,.alumni-name,.gal-head h2) {color:#FBF2EC !important}
-html[data-theme="dark"] :is(.philosophy-card,.past-comp-card,.upcoming-card,.proj-card,.step-card,.subsystem-card,.video-card,.alumni-card,.member-card) :is(h3,h4){color:#FBF2EC !important}
+html[data-theme="dark"] :is(.section-title,.member-name,.alumni-name,.gal-head h2) {color:#F5F7FF !important}
+html[data-theme="dark"] :is(.philosophy-card,.past-comp-card,.upcoming-card,.proj-card,.step-card,.subsystem-card,.video-card,.alumni-card,.member-card) :is(h3,h4){color:#F5F7FF !important}
 html[data-theme="dark"] :is(p,li,.past-comp-meta,.member-role-detail,.section-desc){color:var(--c-text-2)}
-html[data-theme="dark"] .past-comp-meta strong,html[data-theme="dark"] .ach-list li strong{color:#F4E9E2 !important}
+html[data-theme="dark"] .past-comp-meta strong,html[data-theme="dark"] .ach-list li strong{color:#EEF1FA !important}
 /* inline light tints used in the HTML (green/blue/yellow badges and result lines) */
 html[data-theme="dark"] [style*="#ecfdf5"]{background:#1E3322 !important;border-color:#2F5A38 !important;color:#8BCB96 !important}
 html[data-theme="dark"] [style*="color:#047857"],html[data-theme="dark"] [style*="color: #047857"]{color:#8BCB96 !important}
-html[data-theme="dark"] [style*="background:#fff"],html[data-theme="dark"] [style*="background: #fff"],html[data-theme="dark"] [style*="background:white"]{background:#2A1B14 !important}
+html[data-theme="dark"] [style*="background:#fff"],html[data-theme="dark"] [style*="background: #fff"],html[data-theme="dark"] [style*="background:white"]{background:#151E3D !important}
 /* keep logos on white tiles so they stay readable */
 html[data-theme="dark"] :is(.mission-logo-badge,.sponsor-logo-box,.comp-logo){background:#fff !important;border-color:#fff !important}
-html[data-theme="dark"] .proj-img{background:#21160F}
+html[data-theme="dark"] .proj-img{background:#0F1630}
 html[data-theme="dark"] .proj-img img[src*="logos/"],html[data-theme="dark"] .proj-img .proj-logo{background:#fff;border-radius:8px}
 html[data-theme="dark"] .matrix-gallery img[src*="nidar_drone"]{background:#fff}
 /* forms (join page) */
-html[data-theme="dark"] :is(input,select,textarea){background:#21160F !important;color:#F4E9E2 !important;border-color:#5E3A2B !important}
-html[data-theme="dark"] ::placeholder{color:#8A7064 !important}
+html[data-theme="dark"] :is(input,select,textarea){background:#0F1630 !important;color:#EEF1FA !important;border-color:#34437A !important}
+html[data-theme="dark"] ::placeholder{color:#6F7DA6 !important}
 /* gallery + alumni bits */
-html[data-theme="dark"] .gal-nav{background:rgba(26,17,13,.96)}
-html[data-theme="dark"] .gal-chip{color:#F1DCCF;border-color:#5E3A2B}
-html[data-theme="dark"] .gal-item,html[data-theme="dark"] .inside-tile,html[data-theme="dark"] .about-photo{background:#2A1B14}
-html[data-theme="dark"] .alumni-initials{background:#642F23;color:#fff}
-html[data-theme="dark"] .alumni-quote{background:#21160F}
-html[data-theme="dark"] .alumni-links a{border-color:#5E3A2B}
-html[data-theme="dark"] .alumni-cta{border-color:#5E3A2B}
-html[data-theme="dark"] .pc-media2 .pc-m{border-color:#47302A}
-html[data-theme="dark"] .theme-toggle{border-color:#5E3A2B;color:#FBF2EC}
+html[data-theme="dark"] .gal-nav{background:rgba(11,16,38,.96)}
+html[data-theme="dark"] .gal-chip{color:#DCE4FF;border-color:#34437A}
+html[data-theme="dark"] .gal-item,html[data-theme="dark"] .inside-tile,html[data-theme="dark"] .about-photo{background:#151E3D}
+html[data-theme="dark"] .alumni-initials{background:#1E2A55;color:#fff}
+html[data-theme="dark"] .alumni-quote{background:#0F1630}
+html[data-theme="dark"] .alumni-links a{border-color:#34437A}
+html[data-theme="dark"] .alumni-cta{border-color:#34437A}
+html[data-theme="dark"] .pc-media2 .pc-m{border-color:#2A3763}
+html[data-theme="dark"] .theme-toggle{border-color:#34437A;color:#F5F7FF}
 html[data-theme="dark"] .scroll-top,html[data-theme="dark"] #scrollTop,html[data-theme="dark"] .back-to-top{background:#DB5B3E !important;color:#fff !important}
-html[data-theme="dark"] :is(.subsystem-box,.contact-form,.facility-card,.video-wrapper){background:#2A1B14 !important;border-color:#47302A !important}
-html[data-theme="dark"] .subsystem-box :is(h4,strong){color:#FBF2EC !important}
-html[data-theme="dark"] .subsystem-box p,html[data-theme="dark"] .subsystem-box li{color:#D1AF9E !important}
-html[data-theme="dark"] .subsystem-box-header :is(span,div){border-color:#5E3A2B}
-html[data-theme="dark"] .form-group label{color:#F4E9E2 !important}
-html[data-theme="dark"] .form-group :is(input,select,textarea){background:#21160F !important;border-color:#5E3A2B !important;color:#F4E9E2 !important}
+html[data-theme="dark"] :is(.subsystem-box,.contact-form,.facility-card,.video-wrapper){background:#151E3D !important;border-color:#2A3763 !important}
+html[data-theme="dark"] .subsystem-box :is(h4,strong){color:#F5F7FF !important}
+html[data-theme="dark"] .subsystem-box p,html[data-theme="dark"] .subsystem-box li{color:#B8C5E6 !important}
+html[data-theme="dark"] .subsystem-box-header :is(span,div){border-color:#34437A}
+html[data-theme="dark"] .form-group label{color:#EEF1FA !important}
+html[data-theme="dark"] .form-group :is(input,select,textarea){background:#0F1630 !important;border-color:#34437A !important;color:#EEF1FA !important}
 /* v59 alumni: 2 equal-height columns, buttons pinned to the bottom */
 html[data-theme] .alumni-grid{grid-template-columns:repeat(2,1fr) !important;align-items:stretch !important;gap:24px}
 html[data-theme] .alumni-card{height:100%;padding:26px 28px !important}
@@ -4022,39 +4022,82 @@ html[data-theme] .mission-wide .mw-media img{width:100%;aspect-ratio:16/10;objec
 html[data-theme] .mission-wide .mw-media .video-wrapper{margin:0}
 @media (max-width:900px){html[data-theme] .philosophy-card.mission-wide{grid-template-columns:1fr;gap:20px}}
 /* v61 dark theme accents from the user palette */
-html[data-theme="dark"]{--c-cyan:#54E0FD;--c-green:#57A164;--c-beige:#D1AF9E}
-html[data-theme="dark"] .nav-link{color:#D1AF9E !important}
-html[data-theme="dark"] .nav-link:hover,html[data-theme="dark"] .nav-link.active{color:#FBF2EC !important}
+html[data-theme="dark"]{--c-cyan:#54E0FD;--c-green:#57A164;--c-beige:#B8C5E6}
+html[data-theme="dark"] .nav-link{color:#B8C5E6 !important}
+html[data-theme="dark"] .nav-link:hover,html[data-theme="dark"] .nav-link.active{color:#F5F7FF !important}
 html[data-theme="dark"] .nav-link.active::after{background:#54E0FD !important}
 html[data-theme="dark"] :is(.page-hero .section-pill,.cta-kicker,.hero-eyebrow){color:#54E0FD !important}
 html[data-theme="dark"] .section-pill{color:#E98366 !important}
-html[data-theme="dark"] .hero.hero-photo{background:linear-gradient(90deg,rgba(26,17,13,.9) 0%,rgba(26,17,13,.6) 38%,rgba(26,17,13,.05) 70%),url('../assets/images/hero_rover_night.jpg') right 22%/cover no-repeat !important}
-@media (max-width:760px){html[data-theme="dark"] .hero.hero-photo{background:linear-gradient(180deg,rgba(26,17,13,.55) 0%,rgba(26,17,13,.88) 100%),url('../assets/images/hero_rover_night.jpg') 72% center/cover no-repeat !important}}
-html[data-theme="dark"] .hero-stats{border-top-color:rgba(209,175,158,.25)}
-html[data-theme="dark"] .hero-stats span{color:#D1AF9E}
+html[data-theme="dark"] .hero.hero-photo{background:linear-gradient(90deg,rgba(11,16,38,.9) 0%,rgba(11,16,38,.6) 38%,rgba(11,16,38,.05) 70%),url('../assets/images/hero_rover_night.jpg') right 22%/cover no-repeat !important}
+@media (max-width:760px){html[data-theme="dark"] .hero.hero-photo{background:linear-gradient(180deg,rgba(11,16,38,.55) 0%,rgba(11,16,38,.88) 100%),url('../assets/images/hero_rover_night.jpg') 72% center/cover no-repeat !important}}
+html[data-theme="dark"] .hero-stats{border-top-color:rgba(184,197,230,.25)}
+html[data-theme="dark"] .hero-stats span{color:#B8C5E6}
 html[data-theme="dark"] :is(.live-dot,.pulse-dot){background:#54E0FD !important}
 html[data-theme="dark"] .past-comp-result,html[data-theme="dark"] .past-comp-result span{color:#8BCB96 !important}
 html[data-theme="dark"] .past-comp-result i,html[data-theme="dark"] .past-comp-result svg{color:#57A164 !important;stroke:#57A164}
 html[data-theme="dark"] .section a:not(.btn):not(.inside-tile):not(.gal-chip):not([class*="card"]){color:#54E0FD}
-html[data-theme="dark"] .alumni-links a,html[data-theme="dark"] .member-card a{color:#F4E9E2 !important}
+html[data-theme="dark"] .alumni-links a,html[data-theme="dark"] .member-card a{color:#EEF1FA !important}
 html[data-theme="dark"] .alumni-arc b,html[data-theme="dark"] .gal-video figcaption span{color:#54E0FD}
 html[data-theme="dark"] .alumni-quote{border-left-color:#DB5B3E}
 html[data-theme="dark"] .ach-list li::before{background:#DB5B3E}
 html[data-theme="dark"] .step-card.step-active{border-color:#54E0FD !important}
-html[data-theme="dark"] .theme-toggle{color:#54E0FD;border-color:#5E3A2B}
+html[data-theme="dark"] .theme-toggle{color:#54E0FD;border-color:#34437A}
 html[data-theme="dark"] .theme-toggle:hover{border-color:#54E0FD}
-html[data-theme="dark"] .footer{border-top:1px solid #3A2620}
+html[data-theme="dark"] .footer{border-top:1px solid #232F57}
 html[data-theme="dark"] .footer a:hover{color:#54E0FD !important}
-html[data-theme="dark"] .spec-highlight{background:#642F23 !important;color:#F1DCCF !important;border-color:#5E3A2B !important}
-html[data-theme="dark"] table{border-color:#47302A}
-html[data-theme="dark"] :is(th,td){border-color:#47302A !important;color:#D1AF9E}
-html[data-theme="dark"] th{background:#2A1B14 !important;color:#FBF2EC !important}
-html[data-theme="dark"] .upcoming-card .past-comp-result,html[data-theme="dark"] .upcoming-card .past-comp-result span{color:#F1DCCF !important}
+html[data-theme="dark"] .spec-highlight{background:#1E2A55 !important;color:#DCE4FF !important;border-color:#34437A !important}
+html[data-theme="dark"] table{border-color:#2A3763}
+html[data-theme="dark"] :is(th,td){border-color:#2A3763 !important;color:#B8C5E6}
+html[data-theme="dark"] th{background:#151E3D !important;color:#F5F7FF !important}
+html[data-theme="dark"] .upcoming-card .past-comp-result,html[data-theme="dark"] .upcoming-card .past-comp-result span{color:#DCE4FF !important}
 html[data-theme="dark"] .upcoming-card .past-comp-result :is(i,svg){color:#54E0FD !important;stroke:#54E0FD}
-html[data-theme="dark"] .team-filter-btn{background:transparent !important;color:#D1AF9E !important;border:1px solid #5E3A2B !important}
+html[data-theme="dark"] .team-filter-btn{background:transparent !important;color:#B8C5E6 !important;border:1px solid #34437A !important}
 html[data-theme="dark"] .team-filter-btn.active,html[data-theme="dark"] .team-filter-btn:hover{background:#DB5B3E !important;color:#fff !important;border-color:#DB5B3E !important}
 /* v62 dark: member buttons + card hover border */
-html[data-theme="dark"] .member-btn{background:#3A2620 !important;color:#F1DCCF !important;border:1px solid #5E3A2B !important}
+html[data-theme="dark"] .member-btn{background:#232F57 !important;color:#DCE4FF !important;border:1px solid #34437A !important}
 html[data-theme="dark"] .member-btn:hover{background:#DB5B3E !important;color:#fff !important;border-color:#DB5B3E !important}
 html[data-theme="dark"] .member-btn :is(i,svg){color:inherit !important;stroke:currentColor}
-html[data-theme="dark"] :is(.philosophy-card,.member-card,.past-comp-card,.proj-card,.upcoming-card,.subsystem-card,.subsystem-box,.video-card,.sponsor-slot,.step-card,.alumni-card,.gal-video,.comp-photo-item):hover{border-color:#7A5040 !important;box-shadow:0 12px 30px -14px rgba(0,0,0,.7) !important}
+html[data-theme="dark"] :is(.philosophy-card,.member-card,.past-comp-card,.proj-card,.upcoming-card,.subsystem-card,.subsystem-box,.video-card,.sponsor-slot,.step-card,.alumni-card,.gal-video,.comp-photo-item):hover{border-color:#4A5C99 !important;box-shadow:0 12px 30px -14px rgba(0,0,0,.7) !important}
+
+/* =====================================================================
+   v63 DARK THEME NIGHT SKY: fixed star field behind the page.
+   Section backgrounds are made translucent so the stars show through; cards stay solid.
+   ===================================================================== */
+html[data-theme="dark"] body{position:relative;isolation:isolate;
+  background:radial-gradient(ellipse at 15% 0%,#1A2550 0%,transparent 55%),radial-gradient(ellipse at 90% 100%,#1B1A48 0%,transparent 50%),#0B1026 !important;background-attachment:fixed !important}
+html[data-theme="dark"] body::before,html[data-theme="dark"] body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-repeat:repeat}
+html[data-theme="dark"] body::before{background-image:radial-gradient(1px 1px at 165px 77px,rgba(255,255,255,0.53),transparent),radial-gradient(1.5px 1.5px at 274px 48px,rgba(255,255,255,0.51),transparent),radial-gradient(1px 1px at 109px 19px,rgba(200,215,255,0.39),transparent),radial-gradient(1.5px 1.5px at 123px 46px,rgba(255,255,255,0.6),transparent),radial-gradient(1px 1px at 63px 114px,rgba(255,255,255,0.63),transparent),radial-gradient(1px 1px at 295px 299px,rgba(255,255,255,0.53),transparent),radial-gradient(1.5px 1.5px at 285px 68px,rgba(255,255,255,0.48),transparent),radial-gradient(1px 1px at 60px 292px,rgba(255,255,255,0.49),transparent),radial-gradient(1px 1px at 52px 297px,rgba(255,255,255,0.61),transparent),radial-gradient(1px 1px at 49px 280px,rgba(255,255,255,0.67),transparent),radial-gradient(1px 1px at 316px 105px,rgba(255,255,255,0.57),transparent),radial-gradient(1px 1px at 160px 238px,rgba(200,215,255,0.61),transparent),radial-gradient(1px 1px at 153px 127px,rgba(255,255,255,0.71),transparent),radial-gradient(1px 1px at 41px 294px,rgba(200,215,255,0.49),transparent),radial-gradient(1px 1px at 229px 147px,rgba(255,255,255,0.62),transparent),radial-gradient(1px 1px at 262px 214px,rgba(200,215,255,0.42),transparent),radial-gradient(1px 1px at 250px 215px,rgba(255,255,255,0.37),transparent),radial-gradient(1px 1px at 285px 293px,rgba(200,215,255,0.71),transparent),radial-gradient(1px 1px at 179px 304px,rgba(200,215,255,0.57),transparent),radial-gradient(1px 1px at 47px 138px,rgba(255,255,255,0.56),transparent),radial-gradient(1px 1px at 31px 158px,rgba(255,255,255,0.64),transparent),radial-gradient(1px 1px at 145px 197px,rgba(200,215,255,0.75),transparent);background-size:350px 350px;opacity:.9}
+html[data-theme="dark"] body::after{background-image:radial-gradient(2px 2px at 472px 363px,rgba(255,255,255,0.75),transparent),radial-gradient(2.5px 2.5px at 60px 223px,rgba(255,255,255,0.93),transparent),radial-gradient(2px 2px at 253px 407px,rgba(200,215,255,0.82),transparent),radial-gradient(2px 2px at 170px 459px,rgba(200,215,255,0.82),transparent),radial-gradient(2px 2px at 440px 563px,rgba(200,215,255,0.78),transparent),radial-gradient(2px 2px at 389px 236px,rgba(255,255,255,0.75),transparent),radial-gradient(2px 2px at 237px 238px,rgba(255,240,215,0.7),transparent),radial-gradient(2.5px 2.5px at 269px 288px,rgba(200,215,255,0.7),transparent),radial-gradient(2.5px 2.5px at 378px 579px,rgba(255,255,255,0.8),transparent);background-size:600px 600px;animation:arc-twinkle 5s ease-in-out infinite alternate}
+@keyframes arc-twinkle{0%{opacity:1}50%{opacity:.45}100%{opacity:.9}}
+@media (prefers-reduced-motion:reduce){html[data-theme="dark"] body::after{animation:none}}
+html[data-theme="dark"] .section{background:transparent !important}
+html[data-theme="dark"] .section-alt{background:rgba(15,22,48,.55) !important}
+html[data-theme="dark"] .page-hero{background:rgba(17,26,58,.55) !important}
+html[data-theme="dark"] .cta-band{background:rgba(17,26,58,.6) !important}
+html[data-theme="dark"] .footer{background:rgba(7,11,28,.85) !important}
+/* v64 landing: hero fills the whole first screen so "Inside ARC" starts below the fold */
+html[data-theme] .hero.hero-photo{min-height:100vh;min-height:100svh}
+/* v65 no separator lines between page sections */
+html[data-theme] :is(.hero,.hero.hero-photo,.page-hero,.section,.section-alt,.cta-band,.footer){border-top:none !important;border-bottom:none !important}
+/* v66 competitions table: equal-width columns */
+.spec-table{table-layout:fixed;width:100%;min-width:860px}
+.spec-table :is(th,td){padding:16px 14px !important;vertical-align:middle;overflow-wrap:break-word;hyphens:auto}
+.spec-table .spec-highlight,.spec-table td span{white-space:normal}
+/* v66 sponsorship tiers: cumulative, categorised deliverables */
+html[data-theme] .tier-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;align-items:stretch}
+@media (max-width:1040px){html[data-theme] .tier-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){html[data-theme] .tier-grid{grid-template-columns:1fr}}
+html[data-theme] .tier-pkg{display:flex;flex-direction:column;border-top:3px solid var(--tier) !important;padding:24px 22px !important;text-align:left}
+html[data-theme] .tier-tag{align-self:flex-start;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--tier);border:1px solid var(--tier);border-radius:999px;padding:3px 10px;margin-bottom:14px}
+html[data-theme] .tier-price{font-family:var(--font-heading);font-size:1.6rem;font-weight:800;color:var(--text-main);line-height:1.1}
+html[data-theme] .tier-name{color:var(--tier) !important;font-size:1.05rem;margin:4px 0 14px;padding-bottom:14px;border-bottom:1px solid var(--border)}
+html[data-theme] .tier-includes{font-size:.85rem;color:var(--text-muted) !important;margin:0 0 10px}
+html[data-theme] .tier-includes strong{color:var(--text-main) !important}
+html[data-theme] .tier-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px}
+html[data-theme] .tier-list li{font-size:.88rem;line-height:1.45;color:var(--text-secondary);padding-left:16px;position:relative}
+html[data-theme] .tier-list li::before{content:"";position:absolute;left:0;top:.5em;width:7px;height:7px;border-radius:50%;background:var(--tier)}
+html[data-theme] .tier-cat{display:block;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted);margin-bottom:2px}
+/* v67 sponsor logos: full opacity, no hover scaling (both made them look hazy) */
+html[data-theme] .sponsor-logo-box img{opacity:1 !important;filter:none !important;transform:none !important}
+html[data-theme] .sponsor-slot:hover .sponsor-logo-box{transform:none !important;box-shadow:none !important}
+html[data-theme] .sponsor-logo-box img[src*="bitsaa"]{width:100% !important}

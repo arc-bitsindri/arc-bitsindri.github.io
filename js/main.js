@@ -1,5 +1,5 @@
 /* ==========================================================================
-   AERO & ROBOTICS CLUB (ARC) - BIT SINDRI
+   AERO & ROBOTICS COMMUNITY (ARC) - BIT SINDRI
    Main Interactivity Script (Clean & Lightweight)
    ========================================================================== */
 
